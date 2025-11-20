@@ -43,6 +43,7 @@ int main()
   // 245*245*4 = 960,400
 
   us min_terrenos = 32766;
+  us max_terrenos = 32766;
   for (short i = 0; i < lado_max; i++) {
     us lado = lado_max - i;
     us terreno = lado * lado;
@@ -71,7 +72,8 @@ int main()
         // us kj_residuo = M[k][j][1];
         kj_residuo = M[k][j].second;
 
-        if (kj_terrenos <= kj_terrenos_min) {
+        if (terreno <= kj_residuo) {
+          // if(kj_residuo <= kj_terrenos_min
           if (kj_terrenos == kj_terrenos_min && kj_residuo_min <= kj_residuo) { continue; }
           kj_terrenos_min = kj_terrenos;
           kj_residuo_min = kj_residuo;
