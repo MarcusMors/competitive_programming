@@ -1,0 +1,17 @@
+{
+  "C_Cpp.codeAnalysis.clangTidy.checks.disabled": [
+    "misc-include-cleaner",
+    "readability-identifier-length"
+  ],
+  "files.associations": {
+    "*.tpp": "cpp",
+    "cmath": "cpp",
+    "array": "cpp",
+    "random": "cpp",
+    "algorithm": "cpp",
+    "iosfwd": "cpp",
+    "ostream": "cpp",
+    "iostream": "cpp",
+    "vector": "cpp"
+  }
+}
